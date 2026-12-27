@@ -204,7 +204,7 @@ class TestOnePasswordSettings:
 
         settings = AppSettings(extra_field="op://vault/item/field")
         assert settings.known_field == "value"
-        assert settings.extra_field == "extra_value"  # type: ignore[attr-defined]
+        assert settings.extra_field == "extra_value"  # ty: ignore[missing-attribute]
 
     @patch("subprocess.run")
     def test_settings_with_no_secrets(self, mock_run: Mock) -> None:

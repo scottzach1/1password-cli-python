@@ -31,6 +31,9 @@ jobs:
       - name: Run pre-commit hooks
         run: uv run pre-commit run --all-files
 
+      - name: Check types
+        run: uv run ty check
+
   pytest:
     name: Pytest (Python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
