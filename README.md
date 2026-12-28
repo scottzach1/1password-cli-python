@@ -73,6 +73,7 @@ See docstrings for parameters and exceptions.
 uv sync --dev && uv run pre-commit install
 
 # Test
+uv run ty check
 uv run pytest tests/ -v -m "not integration"
 uv run coverage run -m pytest tests/ -m "not integration"
 
